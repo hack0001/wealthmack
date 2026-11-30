@@ -18,6 +18,8 @@ export type Article = {
   draft: boolean;
   /** Path of the tool this article should send readers to */
   tool?: string;
+  /** Key concepts the article covers, for search engines (name + reference URL) */
+  mentions: { name: string; url: string }[];
   html: string;
 };
 
@@ -38,7 +40,15 @@ function read(section: SectionKey, file: string): Article {
     updated: data.updated ? day(data.updated) : undefined,
     draft: Boolean(data.draft),
     tool: data.tool ? String(data.tool) : undefined,
-    html: marked.parse(content, { async: false }),
+    mentions: Array.isArray(data.mentions)
+      ? data.mentions.map((m: { name: unknown; url: unknown }) => ({ name: String(m.name), url: String(m.url) }))
+      : [],
+    // Wide tables scroll inside their own box on small screens instead of
+    // pushing the whole page sideways. tabindex lets keyboard users scroll them.
+    html: marked
+      .parse(content, { async: false })
+      .replaceAll("<table>", '<div class="table-scroll" role="region" aria-label="Table" tabindex="0"><table>')
+      .replaceAll("</table>", "</table></div>"),
   };
 }
 

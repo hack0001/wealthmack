@@ -61,7 +61,7 @@ Three things follow:
 
 The most common mistake is choosing the strike by how much premium it pays. Strikes closer to today's price pay more, because they are more likely to be assigned, and premiums are highest on shares that are falling fast, because the market expects more trouble.
 
-Pick the strike the other way round. Decide what you think the share is worth, and what price would give you a comfortable margin below that, then sell the put at or under it. If the premium at that strike looks too small to bother with, that is useful information too: the market does not expect the share to fall that far.
+Pick the strike the other way round, as [how to choose a strike price](/options/how-to-choose-a-strike-price) explains in detail with a full option chain. Decide what you think the share is worth, and what price would give you a comfortable margin below that, then sell the put at or under it. If the premium at that strike looks too small to bother with, that is useful information too: the market does not expect the share to fall that far.
 
 ## Keep the cash really set aside
 

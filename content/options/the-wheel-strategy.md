@@ -62,6 +62,7 @@ This is the point where the wheel stops being a mechanical income strategy and b
 ## Rules that keep the wheel turning
 
 - **Only wheel shares you want to own.** Pick mature, financially strong companies you would hold through a bad year. A dividend helps while you wait. See [covered calls on dividend shares](/options/covered-calls-on-dividend-shares) for which kinds of share suit the call side.
+- **Choose strikes by price, not premium.** [How to choose a strike price](/options/how-to-choose-a-strike-price) walks through a full option chain for both the put and the call side.
 - **Never let the put premium choose the share.** The highest premiums are on the most volatile shares, which are also the most likely to keep falling after you are assigned.
 - **Keep the cash really set aside.** Each wheel needs the full strike value in cash: $4,750 in this example. Running wheels on borrowed money turns a patient strategy into a leveraged one.
 - **Size it like any other holding.** One wheel on a $50 share commits roughly $5,000 to a single company. Spread across several shares and sectors, as you would with an ordinary portfolio.

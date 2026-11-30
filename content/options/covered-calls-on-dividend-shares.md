@@ -89,7 +89,7 @@ Covered calls make this easier, not harder. A monthly call on each holding means
 If you do sell calls, decide the rules once and follow them:
 
 - **Pick the holdings in advance.** Only the slow-growing, mature companies you would be content to sell at the strike.
-- **Use a fixed approach to strikes and expiries,** for example roughly 5% above the current price, three months out, chosen on the same day each quarter.
+- **Use a fixed approach to strikes and expiries** (see [how to choose a strike price](/options/how-to-choose-a-strike-price)), for example roughly 5% above the current price, three months out, chosen on the same day each quarter.
 - **Decide now what happens if you are assigned.** Either let the shares go and move on, or buy back only at a price you set beforehand. Do not chase.
 - **Consider covering only part of a holding.** If you own 300 shares, selling one call leaves two-thirds of the position free to rise. Each call covers 100 shares, so this only works in multiples of 100.
 

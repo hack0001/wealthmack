@@ -40,6 +40,9 @@ export default function ArticlePage({ section, slug }: { section: SectionKey; sl
     dateModified: a.updated ?? a.date,
     mainEntityOfPage: `${site.url}/${section}/${slug}`,
     publisher: { "@type": "Organization", name: site.name, url: site.url },
+    ...(a.mentions.length > 0 && {
+      mentions: a.mentions.map((m) => ({ "@type": "Thing", name: m.name, sameAs: m.url })),
+    }),
     ...(site.author.name && { author: { "@type": "Person", name: site.author.name, url: `${site.url}/about` } }),
   };
   return (

@@ -58,7 +58,7 @@ Two things follow that are easy to miss when the strategy is described as "incom
 
 ## Before you place one
 
-- Would you be content to sell the shares at the strike? If not, the strike is too low.
+- Would you be content to sell the shares at the strike? If not, the strike is too low. See [how to choose a strike price](/options/how-to-choose-a-strike-price) for how delta and expiration change the picture.
 - Would you still want to own the shares 15% lower? The call does very little to protect you there.
 - Is the premium worth the upside you are giving away? Put your own numbers in the calculator and look at where the two lines cross.
 
