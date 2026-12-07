@@ -53,7 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </footer>
         {site.analytics.cloudflareToken && (
           <script
-            type="module"
+            defer
             src="https://static.cloudflareinsights.com/beacon.min.js"
             data-cf-beacon={JSON.stringify({ token: site.analytics.cloudflareToken })}
           />

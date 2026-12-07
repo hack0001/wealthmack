@@ -60,3 +60,15 @@ The site is fully static: `npm run build` writes plain HTML to `/out`.
    The domain has to be on Cloudflare DNS first.
 
 Every push to `main` then rebuilds and redeploys the site.
+
+## Agent skills
+
+`.claude/skills/` holds skills that Claude Code loads automatically when you work in this repo:
+
+- `impeccable`: design, critique and polish the site's pages (Paul Bakaus, Apache 2.0)
+- `security-audit`: Cloudflare's security review method (MIT)
+- Marketing skills from Corey Haines's marketingskills (MIT): `seo-audit`, `ai-seo`, `schema`, `site-architecture`, `programmatic-seo`, `content-strategy`, `copywriting`, `copy-editing`, `cro`, `emails`, `lead-magnets`, `free-tools`, `link-building`, `marketing-psychology`, `launch`, `analytics`, `social`, `product-marketing`, `competitors`, `customer-research`, `marketing-ideas`
+
+`.agents/product-marketing.md` is the WealthMack profile (audience, voice, competitors, compliance) that the marketing skills read first. Keep it up to date.
+
+To update a skill, re-copy it from its GitHub repository. These folders are not part of the website build.
