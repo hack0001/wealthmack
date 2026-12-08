@@ -78,7 +78,7 @@ There is one risk specific to dividend shares. Most US share options can be exer
 
 If your call is in the money and the dividend is larger than the time value left in the option, the buyer can exercise early to collect the dividend. You then lose both the shares and the dividend you were holding them for, often with no warning beyond an assignment notice the next morning.
 
-To reduce the risk, check the ex-dividend date before you sell a call, and be wary of strikes close to the current price on expiries that span it. If a call is deep in the money just before ex-dividend, assume it may be exercised and decide in advance whether you are happy with that.
+To reduce the risk (the full rules are in [option assignment and early exercise explained](/options/option-assignment-and-early-exercise)), check the ex-dividend date before you sell a call, and be wary of strikes close to the current price on expiries that span it. If a call is deep in the money just before ex-dividend, assume it may be exercised and decide in advance whether you are happy with that.
 
 ## The bigger risk is doing too much
 

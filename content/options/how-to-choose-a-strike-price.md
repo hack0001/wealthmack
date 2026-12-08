@@ -109,7 +109,7 @@ Market-wide fear is often tracked through Cboe's VIX index, but each share has i
 
 Be careful. Implied volatility usually rises before an earnings announcement, which makes premiums look generous, but the share can gap well past your strike overnight. If you would hate to lose the shares at that strike, either choose a strike further out or choose an expiration that ends before the earnings date.
 
-The same applies to ex-dividend dates. Most US share options are American-style, so the holder can exercise early, and an in-the-money call may be exercised the day before the share goes ex-dividend so the holder can collect the dividend. If income is why you own the shares, check the ex-dividend date before choosing an expiration.
+The same applies to ex-dividend dates. Most US share options are American-style, so the holder can exercise early, and an in-the-money call may be exercised the day before the share goes ex-dividend so the holder can collect the dividend. If income is why you own the shares, check the ex-dividend date before choosing an expiration. [Option assignment and early exercise explained](/options/option-assignment-and-early-exercise) shows the exact test.
 
 ## What if the strike is below what I paid for the shares?
 
