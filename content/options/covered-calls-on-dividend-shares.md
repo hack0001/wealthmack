@@ -82,7 +82,7 @@ To reduce the risk (the full rules are in [option assignment and early exercise 
 
 ## The bigger risk is doing too much
 
-The most common mistake I saw among income-focused clients was being too active. They reacted to bad news even when their portfolio was delivering a stable, good yield. They switched in and out of holdings and traded far more than they needed to, instead of letting compounding do its work.
+The most common mistake I saw among income-focused clients was being too active. They reacted to bad news even when their portfolio was delivering a stable, good yield. They switched in and out of holdings and traded far more than they needed to, instead of letting compounding do its work. I look at what that cost them, especially in the 2008 crash, in [why income investors trade too much](/psychology/why-income-investors-trade-too-much).
 
 Covered calls make this easier, not harder. A monthly call on each holding means twelve decisions a year per share: which strike, which expiry, whether to buy it back when the share rises, whether to roll it, what to do after assignment. Each decision is a chance to react to the news of the week. An income portfolio that once needed a review a few times a year now needs attention every month.
 

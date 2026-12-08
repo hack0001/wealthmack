@@ -18,7 +18,7 @@ That framing is the problem. The loss on the first leg is real, whether or not y
 - **The loss never becomes final.** Closing turns a paper loss into a realised one, and people find that painful. Behavioural finance calls the tendency to hold losers too long and sell winners too early the disposition effect, and rolling is one of its neatest disguises.
 - **The credit is visible and the risk is not.** The screen shows the premium you collect on the roll. It does not show that you have extended your exposure to a position that is already going wrong, often for months.
 - **It feels like skill.** Adjusting a position looks like active management. Doing the same thing again and again because the alternative hurts is not a plan.
-- **It is activity in response to bad news.** The most common mistake I saw among clients in investment management was being too active, reacting to bad news even when doing nothing would have served them better. Rolling a loser can be the same reflex in a more sophisticated form.
+- **It is activity in response to bad news.** The most common mistake I saw among clients in investment management was being too active, reacting to bad news even when doing nothing would have served them better. Rolling a loser can be the same reflex in a more sophisticated form. (More on that habit in [why income investors trade too much](/psychology/why-income-investors-trade-too-much).)
 
 ## A worked roll
 
