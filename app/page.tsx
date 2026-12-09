@@ -12,7 +12,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: site.name, description: site.description, publisher: { "@id": `${site.url}/#org` } },
-    { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url, logo: `${site.url}/apple-icon.png` },
+    { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url, logo: `${site.url}/apple-icon.png`, description: site.summary, founder: { "@type": "Person", name: site.author.name, url: `${site.url}/about` } },
   ],
 };
 

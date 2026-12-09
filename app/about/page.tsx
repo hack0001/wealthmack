@@ -29,10 +29,11 @@ export default function About() {
         <h1>About {site.name}</h1>
       </header>
       <div className="prose">
+        <p>{site.summary}</p>
         <p>
-          {site.name} covers options income strategies, dividend investing and
-          the psychology of the people doing it. Every strategy comes with a calculator so
-          you can check the claims against your own numbers.
+          It also covers the psychology of the people doing it. Every strategy
+          comes with a calculator so you can check the claims against your own
+          numbers.
         </p>
         <h2>Who writes it</h2>
         {site.author.bio.map((para) => (

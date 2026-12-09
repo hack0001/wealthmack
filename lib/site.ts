@@ -3,6 +3,11 @@ export const site = {
   name: "WealthMack",
   url: "https://wealthmack.com",
   tagline: "Options income, worked through with real numbers",
+  // The one sentence that says what the site is. Use it word for word on the
+  // About page, in structured data, llms.txt and every social profile, so
+  // search engines and AI tools all see the same description.
+  summary:
+    "WealthMack is a UK site where Tom Patel, CISI-qualified and formerly in investment management, explains covered calls, cash-secured puts, the wheel and dividend investing with free calculators and worked numbers.",
   description:
     "Calculators and worked examples for covered calls, cash-secured puts and the wheel, plus the psychology behind the decisions that go wrong.",
   // Author details. The About page, article bylines and structured data all
