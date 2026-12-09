@@ -67,3 +67,15 @@
 # Old magazine site (2020-2022)
 /business/online-trading-meet-the-traders-who-became-millionaires-from-working-at-home/*  /options  301
 /business/robinhood-trading-app-gamestop-hedge-funds-wall-street-retail-investor-deal/*   /psychology  301
+
+# Old WordPress category archives that match a section on the new site
+/category/investor-psychology                                   /psychology  301
+/category/investor-psychology/*                                 /psychology  301
+/category/book-reviews                                          /psychology  301
+/category/book-reviews/*                                        /psychology  301
+
+# Old Yoast sitemaps still requested by crawlers
+/sitemap_index.xml                                              /sitemap.xml  301
+/post-sitemap.xml                                               /sitemap.xml  301
+/page-sitemap.xml                                               /sitemap.xml  301
+/category-sitemap.xml                                           /sitemap.xml  301
