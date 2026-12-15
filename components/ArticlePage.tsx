@@ -43,7 +43,22 @@ export default function ArticlePage({ section, slug }: { section: SectionKey; sl
     ...(a.mentions.length > 0 && {
       mentions: a.mentions.map((m) => ({ "@type": "Thing", name: m.name, sameAs: m.url })),
     }),
-    ...(site.author.name && { author: { "@type": "Person", name: site.author.name, url: `${site.url}/about` } }),
+    ...(site.author.name && {
+      author: {
+        "@type": "Person",
+        "@id": `${site.url}/about#person`,
+        name: site.author.name,
+        url: `${site.url}/about`,
+        description: site.author.credential.replace(/^Written by /, ""),
+        knowsAbout: site.author.knowsAbout,
+        sameAs: Object.values(site.social),
+        hasCredential: {
+          "@type": "EducationalOccupationalCredential",
+          name: site.author.qualification,
+          recognizedBy: { "@type": "Organization", name: "Chartered Institute for Securities & Investment (CISI)", url: "https://www.cisi.org" },
+        },
+      },
+    }),
   };
   return (
     <article className="wrap">
@@ -59,6 +74,16 @@ export default function ArticlePage({ section, slug }: { section: SectionKey; sl
         </p>
       </header>
       <div className="prose" dangerouslySetInnerHTML={{ __html: a.html }} />
+      {site.author.name && (
+        <aside className="author-box" aria-label="About the author">
+          <h2>About the author</h2>
+          <p>{site.author.bio[0]}</p>
+          <p>
+            This article is education, not personal advice. Every figure is sourced or worked through in the text so you can check it.{" "}
+            <Link href="/about">More about {site.author.name}</Link>
+          </p>
+        </aside>
+      )}
       {a.tool && (
         <aside className="tool-cta">
           <h2>Run it with your own numbers</h2>

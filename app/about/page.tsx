@@ -10,7 +10,9 @@ export const metadata: Metadata = {
 const personLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": `${site.url}/about#person`,
   name: site.author.name,
+  sameAs: Object.values(site.social),
   url: `${site.url}/about`,
   email: `mailto:${site.contact.email}`,
   knowsAbout: site.author.knowsAbout,
@@ -49,7 +51,8 @@ export default function About() {
             <h2>Get in touch</h2>
             <p>
               Spotted a mistake, or have a question about a calculator? Email{" "}
-              <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>.
+              <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
+              {site.social.x && <>, or find me on X at <a href={site.social.x} rel="me">@wealthmack</a></>}.
             </p>
           </>
         )}

@@ -48,6 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/about">About</Link>
               <Link href="/disclosures">Terms and risk</Link>
               <Link href="/privacy">Privacy</Link>
+              {site.social.x && <a href={site.social.x} rel="me">X (@wealthmack)</a>}
             </nav>
           </div>
         </footer>

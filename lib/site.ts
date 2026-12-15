@@ -29,6 +29,12 @@ export const site = {
   contact: {
     email: "thomas@wealthmack.com",
   },
+  // Profiles that belong to the site and its author. Used for the footer
+  // links and for sameAs in structured data, which ties the site and the
+  // author to the same identity across the web.
+  social: {
+    x: "https://x.com/wealthmack",
+  },
   // Cloudflare Web Analytics site token (public, safe to commit). Find it in
   // Cloudflare > Web Analytics > Manage site > "Enable with JS Snippet
   // installation": copy the value after "token" in the snippet. Leave empty

@@ -103,7 +103,7 @@ Yes. Implied volatility is the size of move the market expects, worked out from 
 | 37% | $1.20 | 0.35 |
 | 55% (stressed) | $2.18 | 0.42 |
 
-Market-wide fear is often tracked through Cboe's VIX index, but each share has its own implied volatility, and it jumps before events like earnings announcements. If you keep a fixed delta, high volatility automatically pushes your strike further from today's price. If you keep a fixed strike, it raises both your income and your risk.
+Market-wide fear is often tracked through Cboe's VIX index, but each share has its own implied volatility, and it jumps before events like earnings announcements. If you keep a fixed delta, high volatility automatically pushes your strike further from today's price. If you keep a fixed strike, it raises both your income and your risk. For what the numbers mean and how to read them, see [implied volatility for covered calls and cash-secured puts](/options/implied-volatility-for-option-sellers).
 
 ## Should I sell covered calls before earnings?
 
